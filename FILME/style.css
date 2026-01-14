@@ -1,0 +1,179 @@
+/* ========== PALETA ========== */
+:root {
+  --preto: #0A0A0A;
+  --cinza: #1A1A1A;
+  --branco: #FFFFFF;
+  --dourado: #D4AF37;
+  --ouro: #FFD700;
+
+  /* Tipografia opcional */
+  --fonte-base: "Open Sans", Arial, sans-serif;
+  --fonte-titulo: "Cinzel", serif;
+  --fonte-destaque: "Montserrat", sans-serif;
+
+  /* Espaçamentos */
+  --radius: 10px;
+  --transicao: 0.3s ease-in-out;
+}
+
+/* ===== Reset básico ===== */
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+/* ===== Body ===== */
+body {
+  font-family: var(--fonte-base);
+  background-color: var(--preto);
+  color: var(--branco);
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: var(--cinza);
+  padding: 12px 20px;
+  text-align: center;
+}
+
+nav a {
+  color: var(--ouro);
+  margin: 0 12px;
+  text-decoration: none;
+  font-family: var(--fonte-destaque);
+  transition: var(--transicao);
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--dourado);
+}
+
+/* ===== Hero ===== */
+.hero {
+  background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+              url('https://images.unsplash.com/photo-1517602302552-471fe67acf66') center/cover;
+  padding: 120px 20px;
+  text-align: center;
+  animation: fade 1.8s ease-out;
+}
+
+.hero h1 {
+  font-family: var(--fonte-titulo);
+  font-size: clamp(2rem, 5vw, 3rem);
+  margin-bottom: 20px;
+  color: var(--ouro);
+}
+
+.hero button {
+  background-color: var(--ouro);
+  border: none;
+  padding: 15px 25px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: var(--radius);
+  transition: var(--transicao);
+}
+
+.hero button:hover,
+.hero button:focus-visible {
+  background-color: var(--dourado);
+}
+
+/* ===== Grid/Galeria ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+  padding: 20px;
+}
+
+.grid img {
+  border-radius: var(--radius);
+  animation: zoom 1s ease forwards;
+}
+
+/* ===== Formulário ===== */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 20px;
+}
+
+/* ===== Animações ===== */
+@keyframes fade {
+  from { opacity: 0 }
+  to   { opacity: 1 }
+}
+
+@keyframes zoom {
+  from { transform: scale(.85) }
+  to   { transform: scale(1) }
+}
+.sobre-filme {
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.sobre-filme h1 {
+  font-family: var(--fonte-titulo);
+  color: var(--ouro);
+  margin-bottom: 16px;
+}
+.quem-sou-eu {
+  padding: 20px;
+  text-align: center;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.quem-sou-eu .avatar {
+  width: 200px;
+  border-radius: var(--radius);
+  margin: 15px 0;
+  animation: fade 1.2s ease-in;
+}
+.participe {
+  padding: 20px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.participe form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.participe fieldset {
+  border: 1px solid var(--cinza);
+  padding: 10px 12px;
+  border-radius: var(--radius);
+}
+
+.participe legend {
+  padding: 0 6px;
+  font-family: var(--fonte-destaque);
+  color: var(--ouro);
+}
+.galeria {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.galeria h1 {
+  font-family: var(--fonte-titulo);
+  color: var(--ouro);
+  text-align: center;
+  margin-bottom: 20px;
+}
